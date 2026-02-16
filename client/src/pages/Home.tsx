@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { TerminalInput } from '@/components/TerminalInput';
 import { StockCard } from '@/components/StockCard';
 import { MatrixBackground } from '@/components/MatrixBackground';
+import { RocketMinigame } from '@/components/RocketMinigame';
 import { useAnalyzeTicker } from '@/hooks/use-analyze';
 import { Loader2, AlertTriangle, TrendingUp, TrendingDown, Minus } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
@@ -245,6 +246,11 @@ export default function Home() {
             </motion.div>
           )}
         </AnimatePresence>
+
+        {/* Rocket Minigame */}
+        <section className="max-w-4xl mx-auto">
+          <RocketMinigame />
+        </section>
 
       </div>
     </div>
